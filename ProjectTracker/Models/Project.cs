@@ -1,0 +1,15 @@
+﻿namespace ProjectTracker.Models;
+
+public class Project
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = "";
+
+    public Project() { }
+
+    public Project(int id, string name)
+    {
+        Id = id;
+        Name = name;
+    }
+}
